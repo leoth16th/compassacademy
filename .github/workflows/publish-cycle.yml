@@ -13,7 +13,7 @@ name: publish-cycle
   # trigger (cPanel host has cron but no SSH/Python - would need a tiny
   # PHP webhook-ping script, deferred until we see how this performs).
   schedule:
-    - cron: '37 4 * * *'
+    - cron: '13 14 * * *'
   workflow_dispatch: {}
 
 permissions:

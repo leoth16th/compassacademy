@@ -42,7 +42,7 @@ def main() -> None:
     ap.add_argument("--text-file", required=True, help="path to caption/post text file")
     ap.add_argument("--image", default=None, help="optional path to photo")
     ap.add_argument("--pillar", default=None)
-    ap.add_argument("--time", default="09:00")
+    ap.add_argument("--time", default="17:00")
     args = ap.parse_args()
 
     text_src = Path(args.text_file)
